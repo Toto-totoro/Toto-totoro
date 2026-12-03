@@ -1,6 +1,6 @@
 # supp
 Hey :)  
-I’m currently torturing myself with Blender Geometry Node to GLSL translation
+I’m currently torturing myself with web dev once again
 
 
 # Mom, look what I can do (to certain extends)
